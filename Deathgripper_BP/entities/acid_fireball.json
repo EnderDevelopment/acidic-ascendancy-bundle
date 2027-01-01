@@ -1,0 +1,57 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "enderdev:acid_fireball",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "spawn_category": "projectile"
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["projectile", "acid_fireball"]
+      },
+      "minecraft:collision_box": {
+        "width": 0.4,
+        "height": 0.4
+      },
+      "minecraft:physics": {},
+      "minecraft:projectile": {
+        "on_hit": {
+          "impact_damage": {
+            "damage": 8,
+            "knockback": true
+          },
+          "mob_effect": {
+            "effect": "poison",
+            "durationeasy": 8,
+            "durationnormal": 8,
+            "durationhard": 8,
+            "amplifier": 1
+          },
+          "catch_fire": false,
+          "definition_fire": {
+            "fire": 0
+          },
+          "spawn_aoe_cloud": {
+            "radius": 3.0,
+            "radius_on_use_delta": -0.5,
+            "duration": 8,
+            "color": "#44AA00",
+            "particle": "splash_potion",
+            "effect_name": "poison",
+            "potion_id": 9,
+            "affects_owner": false
+          },
+          "remove_on_hit": {}
+        },
+        "power": 2.0,
+        "gravity": 0.02,
+        "uncertainty_base": 0.0,
+        "uncertainty_multiplier": 0,
+        "anchor": 1,
+        "offset": [0, 0.3, 0]
+      }
+    }
+  }
+}
